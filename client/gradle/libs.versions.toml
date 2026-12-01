@@ -1,23 +1,23 @@
 [versions]
-kotlin = "2.4.20"
-agp = "9.3.3"
-ksp = "2.3.12"
+kotlin = "2.4.21"
+agp = "9.5.3"
+ksp = "2.3.14"
 room3 = "3.0.3"
 sqlite = "2.7.1"
-skie = "0.10.15"
+skie = "0.10.16"
 coroutines = "1.11.0"
 cryptography = "0.6.0"
 koin = "4.2.2"
-ktor = "3.6.0"
+ktor = "3.6.2"
 lifecycle = "2.8.7"
-securityCrypto = "1.0.0"
-composeBom = "2026.04.01"
-navigation = "2.9.8"
+securityCrypto = "1.1.0"
+composeBom = "2026.11.01"
+navigation = "2.10.2"
 activity = "1.13.0"
-camerax = "1.4.2"
+camerax = "1.7.0"
 mlkitBarcodeScanning = "17.3.0"
 turbine = "1.2.1"
-mokkery = "3.5.1"
+mokkery = "3.6.0"
 # Static analysis:
 # - detekt 1.23.8 = latest stable 1.x (built: Kotlin 2.0.21, Gradle 8.12.1).
 #   No stable 1.x runs natively on Kotlin 2.4; 2.0.x (Kotlin 2.4 native) is
@@ -30,7 +30,7 @@ ktlintGradle = "14.2.0"
 kover = "0.9.11"
 # osv-scanner plugin 6.3.0: latest stable 6.x (portal, 18 Oct 2026). SARIF-native
 # output, no NVD key, no token (advisory only).
-osvScanner = "6.3.0"
+osvScanner = "6.3.3"
 
 [libraries]
 kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
