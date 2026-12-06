@@ -1,0 +1,37 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "agents": {
+    "build": {
+      "permissions": [
+        // kicad-cli: version and rule checks (erc/drc report reads)
+        { "action": "shell", "resource": "kicad-cli version *", "effect": "allow" },
+        { "action": "shell", "resource": "kicad-cli sch erc *", "effect": "allow" },
+        { "action": "shell", "resource": "kicad-cli pcb drc *", "effect": "allow" },
+
+        // PlatformIO: inventory reads (pio run and installs stay on ask)
+        { "action": "shell", "resource": "pio pkg list *", "effect": "allow" },
+        { "action": "shell", "resource": "pio device list *", "effect": "allow" },
+
+        // clang-format: dry-run checks only (-i rewrites stay on ask)
+        { "action": "shell", "resource": "clang-format --dry-run *", "effect": "allow" }
+      ]
+    }
+  },
+
+  // === MCP Servers ===
+  "mcp": {
+    "servers": {
+      "figma-console": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "figma-console-mcp@latest"
+        ],
+        "pool": true,
+        "disabled": true
+      }
+    }
+  }
+}
